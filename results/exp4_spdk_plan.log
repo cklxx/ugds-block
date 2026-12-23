@@ -1,0 +1,25 @@
+=== SPDK/uGDS BAR1 P2P Planner (4 disks & 8 disks) ===
+[SPDK/uGDS P2P Plan] disks=4 stripe=128KB mdts=128KB bs=4KB -> 1.00 SQEs/op, 0.00 PRP-list-entries/SQE, plan_rate=67.20M SQEs/s
+spdk_p2p_plan  | gpu=1 disks=4 stripe= 128K bs=   4K qd= 32 thr= 1 seq  sqp=0 |   0.00 GB/s (  0.00 GiB/s) | 67195.02 kIOPS | avg=    0.0 p50=    0.0 p99=    0.0 us | err=0
+[SPDK/uGDS P2P Plan] disks=8 stripe=128KB mdts=128KB bs=4KB -> 1.00 SQEs/op, 0.00 PRP-list-entries/SQE, plan_rate=68.26M SQEs/s
+spdk_p2p_plan  | gpu=1 disks=8 stripe= 128K bs=   4K qd= 32 thr= 1 seq  sqp=0 |   0.00 GB/s (  0.00 GiB/s) | 68264.74 kIOPS | avg=    0.0 p50=    0.0 p99=    0.0 us | err=0
+[SPDK/uGDS P2P Plan] disks=4 stripe=128KB mdts=128KB bs=16KB -> 1.00 SQEs/op, 3.00 PRP-list-entries/SQE, plan_rate=60.60M SQEs/s
+spdk_p2p_plan  | gpu=1 disks=4 stripe= 128K bs=  16K qd= 32 thr= 1 seq  sqp=0 |   0.00 GB/s (  0.00 GiB/s) | 60604.39 kIOPS | avg=    0.0 p50=    0.0 p99=    0.0 us | err=0
+[SPDK/uGDS P2P Plan] disks=8 stripe=128KB mdts=128KB bs=16KB -> 1.00 SQEs/op, 3.00 PRP-list-entries/SQE, plan_rate=60.41M SQEs/s
+spdk_p2p_plan  | gpu=1 disks=8 stripe= 128K bs=  16K qd= 32 thr= 1 seq  sqp=0 |   0.00 GB/s (  0.00 GiB/s) | 60414.49 kIOPS | avg=    0.0 p50=    0.0 p99=    0.0 us | err=0
+[SPDK/uGDS P2P Plan] disks=4 stripe=128KB mdts=128KB bs=64KB -> 1.00 SQEs/op, 15.00 PRP-list-entries/SQE, plan_rate=38.66M SQEs/s
+spdk_p2p_plan  | gpu=1 disks=4 stripe= 128K bs=  64K qd= 32 thr= 1 seq  sqp=0 |   0.00 GB/s (  0.00 GiB/s) | 38655.20 kIOPS | avg=    0.0 p50=    0.0 p99=    0.0 us | err=0
+[SPDK/uGDS P2P Plan] disks=8 stripe=128KB mdts=128KB bs=64KB -> 1.00 SQEs/op, 15.00 PRP-list-entries/SQE, plan_rate=40.39M SQEs/s
+spdk_p2p_plan  | gpu=1 disks=8 stripe= 128K bs=  64K qd= 32 thr= 1 seq  sqp=0 |   0.00 GB/s (  0.00 GiB/s) | 40393.39 kIOPS | avg=    0.0 p50=    0.0 p99=    0.0 us | err=0
+[SPDK/uGDS P2P Plan] disks=4 stripe=128KB mdts=128KB bs=128KB -> 1.00 SQEs/op, 31.00 PRP-list-entries/SQE, plan_rate=22.86M SQEs/s
+spdk_p2p_plan  | gpu=1 disks=4 stripe= 128K bs= 128K qd= 32 thr= 1 seq  sqp=0 |   0.00 GB/s (  0.00 GiB/s) | 22860.22 kIOPS | avg=    0.0 p50=    0.0 p99=    0.0 us | err=0
+[SPDK/uGDS P2P Plan] disks=8 stripe=128KB mdts=128KB bs=128KB -> 1.00 SQEs/op, 31.00 PRP-list-entries/SQE, plan_rate=22.88M SQEs/s
+spdk_p2p_plan  | gpu=1 disks=8 stripe= 128K bs= 128K qd= 32 thr= 1 seq  sqp=0 |   0.00 GB/s (  0.00 GiB/s) | 22877.87 kIOPS | avg=    0.0 p50=    0.0 p99=    0.0 us | err=0
+[SPDK/uGDS P2P Plan] disks=4 stripe=128KB mdts=128KB bs=256KB -> 2.00 SQEs/op, 31.00 PRP-list-entries/SQE, plan_rate=31.06M SQEs/s
+spdk_p2p_plan  | gpu=1 disks=4 stripe= 128K bs= 256K qd= 32 thr= 1 seq  sqp=0 |   0.00 GB/s (  0.00 GiB/s) | 15532.02 kIOPS | avg=    0.0 p50=    0.0 p99=    0.0 us | err=0
+[SPDK/uGDS P2P Plan] disks=8 stripe=128KB mdts=128KB bs=256KB -> 2.00 SQEs/op, 31.00 PRP-list-entries/SQE, plan_rate=32.03M SQEs/s
+spdk_p2p_plan  | gpu=1 disks=8 stripe= 128K bs= 256K qd= 32 thr= 1 seq  sqp=0 |   0.00 GB/s (  0.00 GiB/s) | 16015.60 kIOPS | avg=    0.0 p50=    0.0 p99=    0.0 us | err=0
+[SPDK/uGDS P2P Plan] disks=4 stripe=128KB mdts=128KB bs=1024KB -> 8.00 SQEs/op, 31.00 PRP-list-entries/SQE, plan_rate=33.38M SQEs/s
+spdk_p2p_plan  | gpu=1 disks=4 stripe= 128K bs=1024K qd= 32 thr= 1 seq  sqp=0 |   0.00 GB/s (  0.00 GiB/s) | 4172.48 kIOPS | avg=    0.0 p50=    0.0 p99=    0.0 us | err=0
+[SPDK/uGDS P2P Plan] disks=8 stripe=128KB mdts=128KB bs=1024KB -> 8.00 SQEs/op, 31.00 PRP-list-entries/SQE, plan_rate=33.58M SQEs/s
+spdk_p2p_plan  | gpu=1 disks=8 stripe= 128K bs=1024K qd= 32 thr= 1 seq  sqp=0 |   0.00 GB/s (  0.00 GiB/s) | 4197.52 kIOPS | avg=    0.0 p50=    0.0 p99=    0.0 us | err=0
